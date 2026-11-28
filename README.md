@@ -15,6 +15,15 @@ It does not write Methods, Results, or Discussion, and it does not invent
 sources, bibliographic fields, numerical results, evaluation scores, or access
 to an unread original.
 
+## Supported operations
+
+The task brief selects the operation: new drafting, targeted revision, citation
+formatting, bilingual conversion, structured output, or audit-only review. The
+Skill does not turn every request into a full rewrite. In particular, citation
+formatting preserves the scientific prose, bilingual conversion preserves all
+claims and qualifiers, and audit-only mode returns located issues without
+silently editing the manuscript.
+
 ## Inputs
 
 At evaluation or runtime, read the actual task brief, case JSON, and material
