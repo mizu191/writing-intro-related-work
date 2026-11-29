@@ -2,11 +2,13 @@
 name: writing-intro-related-work
 description: >
   Write, revise, format, translate, structure, or audit research-paper
-  Introductions and Related Work with traceable evidence. Trigger for “写引言”,
-  “整理/分组相关工作”, “补引用”, “核对贡献”, citation formatting, bilingual
-  conversion, or claim-to-source verification. Bind citations to supported
-  claims, compare technical routes, derive gaps from cited evidence, and align
-  contributions with actual results. Not for Methods, Results, or Discussion.
+  Introductions, Related Work, research background, research gaps, and
+  contributions with traceable evidence. Trigger for “写引言”, “写研究背景”,
+  “整理/分组相关工作”, “相关工作对比”, “研究空白”, “写贡献”, “补引用”,
+  “核对贡献”, “引用/参考文献格式”, “引言润色”, “把引言改成中文/英文”, or
+  claim-to-source verification. Bind citations to supported claims, compare
+  technical routes, derive gaps from cited evidence, and align contributions
+  with actual results. Not for writing Methods, Results, or Discussion.
 ---
 
 # Introduction and Related Work with auditable evidence
@@ -15,6 +17,19 @@ The requested artifact comes first. Evidence tables support the manuscript;
 they never replace it. Use only facts in the supplied paper, notes, references,
 and explicitly retrieved records. Do not invent citations, metadata, results,
 novelty, or access to unread sources.
+
+## Invariants
+
+1. Deliver the complete requested artifact in the required file, language,
+   length, and format; never stop at an outline, plan, or explanation.
+2. Give every factual or comparative claim a `P`/`L` source, mark inferences
+   `I`, and leave unresolved items `U` with the reason.
+3. Compare related work on shared dimensions; derive every gap from cited
+   evidence; bind every contribution to this paper's actual evidence.
+4. Resolve every citation to a supplied reference and never repair metadata
+   from memory.
+5. Disclose missing material, conflicts, access limits, and substantive edits
+   in `result.json`; do not delete unfavorable evidence.
 
 ## 1. Read the actual contract and select one operation
 
