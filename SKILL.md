@@ -68,6 +68,13 @@ not an experimental conclusion.
 When the task asks for a full Introduction/Related Work, connect the following
 parts unless another structure is specified. They need not be literal headings.
 
+For a full draft, first make a compact paragraph plan using
+`assets/templates/manuscript_blueprint.md`: each planned paragraph records its
+purpose, supported claims, evidence IDs, citation IDs, and transition. Use that
+plan to write complete prose; never submit the plan or leave its placeholders in
+the manuscript. Skip this planning aid for revision-only, formatting,
+translation, structured-output, and audit-only tasks.
+
 ### Background
 
 Identify the concrete research thread, object, technical constraint, and
@@ -151,8 +158,9 @@ Run a separate final audit:
 8. translation/format-only operations did not change scientific content;
 9. unresolved issues remain visible rather than being deleted.
 
-Templates in `assets/templates/` are optional working aids. Do not spend the
-budget filling every cell when a compact ledger suffices.
+Except for the compact paragraph plan used in full drafting, the templates are
+optional working aids. Keep all planning compact; do not spend the budget
+filling every cell when a short ledger and plan suffice.
 
 ## 6. Output contract
 
