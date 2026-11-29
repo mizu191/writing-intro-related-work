@@ -66,6 +66,8 @@ The rules and exception table are in `SKILL.md`.
 - `assets/templates/evidence_ledger.md`: source and claim traceability tables.
 - `assets/templates/argument_matrices.md`: grouping, gap, and contribution
   matrices.
+- `assets/templates/manuscript_blueprint.md`: a paragraph-purpose, evidence,
+  citation, and transition plan used only for full drafting tasks.
 - `scripts/audit_draft.py`: read-only structural checker using only the Python
   3 standard library. Resolve it relative to the loaded `SKILL.md`.
 
