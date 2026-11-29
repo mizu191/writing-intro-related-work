@@ -5,11 +5,13 @@ Related Work, research gaps, contributions, and citation-to-claim alignment.
 
 ## Responsibility and boundary
 
-Use this Skill for requests such as “写引言”, “整理相关工作”, “补引用”,
-“核对贡献”, or “rewrite the introduction”. It addresses five recurring failure
-modes: unsupported background padding, chronological abstract concatenation,
-gaps not derivable from the cited literature, contributions whose scope exceeds
-the results, and citations that cannot be traced to a supplied reference.
+Use this Skill for requests such as “写引言”, “写研究背景”, “整理相关工作”,
+“相关工作对比”, “研究空白”, “写贡献”, “补引用”, “核对贡献”,
+“引用/参考文献格式”, “引言润色”, or “rewrite the introduction”. It addresses
+five recurring failure modes: unsupported background padding, chronological
+abstract concatenation, gaps not derivable from the cited literature,
+contributions whose scope exceeds the results, and citations that cannot be
+traced to a supplied reference.
 
 It does not write Methods, Results, or Discussion, and it does not invent
 sources, bibliographic fields, numerical results, evaluation scores, or access
